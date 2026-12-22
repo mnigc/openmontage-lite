@@ -1,0 +1,45 @@
+# OpenMontage Lite - Global Configuration
+# Slim derivative of OpenMontage: free/local tools only, no paid APIs.
+
+llm:
+  # The orchestrating agent is the LLM; this block only records a
+  # preference for any local helper model. "ollama" keeps it free/local.
+  provider: ollama               # ollama | (bring your own agent)
+  model: null                    # null = use provider default
+  temperature: 0.7
+  max_tokens: 4096
+
+tts:
+  # Local Qwen3-TTS voice clone (x-vector). Point qwen_tts_home at your
+  # local QwenTTS checkout, or set the QWEN_TTS_HOME environment
+  # variable. Leave empty to use the Piper offline fallback.
+  qwen_tts_home: ""
+  voice_mode: x-vector
+
+budget:
+  # Kept for schema compatibility; the bundled tools are free/local,
+  # so spend should stay at zero. Any future paid tool needs approval.
+  mode: cap                      # observe | warn | cap
+  total_usd: 0.00
+  reserve_pct: 0.10
+  single_action_approval_usd: 0.00
+  require_approval_for_new_paid_tool: true
+
+checkpoint:
+  policy: guided                 # guided | manual_all | auto_noncreative
+  storage_dir: pipeline          # relative to project root
+
+output:
+  default_format: mp4
+  default_codec: libx264
+  default_audio_codec: aac
+  default_resolution: "1920x1080"
+  default_fps: 30
+  default_crf: 23
+
+paths:
+  pipeline_dir: pipeline
+  library_dir: library
+  styles_dir: styles
+  skills_dir: skills
+  output_dir: output

@@ -1,0 +1,23 @@
+# OpenMontage Lite - core dependencies (free/local tool chain only)
+pyyaml>=6.0
+pydantic>=2.0
+jsonschema>=4.20
+python-dotenv>=1.0
+Pillow>=10.0
+numpy>=1.24
+requests>=2.31
+certifi>=2026.10.19
+
+# Optional, per tool (install only what you use):
+#   piper-tts            # tools/audio/piper_tts.py (offline TTS fallback)
+#   faster-whisper       # tools/analysis/transcriber.py
+#   whisperx             # word-level subtitle alignment
+#   opencv-python        # frame sampling / scene detection helpers
+#   scenedetect          # tools/analysis/scene_detect.py
+#   rembg                # tools/enhancement/bg_remove.py
+#   diffusers torch      # tools/graphics/local_diffusion.py (local GPU)
+#   yt-dlp               # tools/analysis/video_downloader.py
+#   youtube-transcript-api  # tools/analysis/transcript_fetcher.py
+#   websocket-client     # ComfyUI client progress channel
+#   pygments             # tools/graphics/code_snippet.py
+#   pythainlp            # Thai word segmentation for karaoke captions

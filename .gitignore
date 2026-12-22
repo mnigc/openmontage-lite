@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node / Remotion
+node_modules/
+remotion-composer/out/
+remotion-composer/.remotion/
+
+# Secrets & local config
+.env
+.env.*
+!.env.example
+
+# Render outputs & generated media
+output/
+out/
+renders/
+render-outputs/
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.srt
+*.ass
+
+# Downloaded stock footage / assets & caches
+library/
+assets/downloads/
+materials/
+cache/
+.openmontage-cache/
+pipeline/
+projects/
+
+# Model weights
+*.onnx
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+models/
+
+# Fonts (binary; OFL licence texts stay tracked)
+*.woff
+*.woff2
+*.ttf
+*.otf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
